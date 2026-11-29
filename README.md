@@ -21,15 +21,25 @@ O FinanGest busca facilitar esse processo, oferecendo uma ferramenta para regist
 
 - [ ] Cadastro de receitas
 - [ ] Cadastro de despesas
-- [ ] Listagem de movimentações
-- [ ] Cálculo do total de receitas
-- [ ] Cálculo do total de despesas
-- [ ] Cálculo do saldo financeiro
+- [x] Listagem de movimentações pelo terminal
+- [x] Cálculo do total de receitas
+- [x] Cálculo do total de despesas
+- [x] Cálculo do saldo financeiro
 - [ ] Edição de movimentações
 - [ ] Exclusão de movimentações
 - [ ] Armazenamento permanente de dados
 - [ ] Cadastro e autenticação de usuários
 - [ ] Painel de controle financeiro
+
+## Funcionalidades implementadas
+
+- [x] Listagem de movimentações financeiras
+- [x] Identificação de receitas e despesas
+- [x] Cálculo do total de receitas
+- [x] Cálculo do total de despesas
+- [x] Cálculo do saldo financeiro
+- [x] Classificação da situação financeira
+- [x] Validação do tipo de movimentação
 
 ## Tecnologias
 
@@ -48,13 +58,59 @@ O FinanGest busca facilitar esse processo, oferecendo uma ferramenta para regist
 - PostgreSQL
 - React
 
+## Como executar o projeto
+
+### Pré-requisitos
+
+- Node.js instalado na máquina.
+
+### Execução
+
+1. Abra a pasta do projeto no VS Code.
+2. Abra o terminal na pasta do projeto.
+3. Execute o seguinte comando:
+
+```bash
+node script.js
+```
+
+As movimentações financeiras podem ser alteradas diretamente no array `transacoes`, localizado no arquivo `script.js`.
+
+Cada movimentação possui uma descrição, um tipo e um valor.
+
 ## Objetivo de aprendizado
 
 Desenvolver uma aplicação Full Stack, aplicando conhecimentos de Engenharia de Software, lógica de programação, desenvolvimento front-end, back-end, banco de dados e controle de versões.
 
+## Testes realizados
+
+Os testes foram realizados manualmente pelo terminal, utilizando o Node.js, com o objetivo de verificar o comportamento do motor financeiro em diferentes cenários.
+
+| ID | Cenário | Resultado |
+| --- | --- | --- |
+| CT-001 | Saldo positivo | Aprovado |
+| CT-002 | Saldo negativo | Aprovado |
+| CT-003 | Saldo zerado | Aprovado |
+| CT-004 | Array vazio | Aprovado |
+| CT-005 | Apenas receitas | Aprovado |
+| CT-006 | Apenas despesas | Aprovado |
+| CT-007 | Tipo de movimentação inválido | Aprovado |
+
+**Resultado geral:** 7 de 7 testes manuais aprovados.
+
+## Limitações atuais
+
+Nesta versão, o FinanGest funciona exclusivamente pelo terminal e utiliza dados definidos manualmente no código.
+
+O sistema ainda não possui interface gráfica, armazenamento permanente de dados, autenticação de usuários ou integração com banco de dados.
+
+Suas funcionalidades estão limitadas à listagem e classificação de movimentações, ao cálculo de receitas, despesas e saldo financeiro e à validação do tipo de movimentação.
+
+O saldo financeiro calculado representa a diferença entre as receitas e despesas registradas, não necessariamente o lucro contábil do negócio.
+
 ## Status do projeto
 
-Em desenvolvimento — Fase inicial de planejamento e configuração do ambiente.
+Em desenvolvimento — Motor financeiro inicial implementado e validado por meio de sete testes manuais.
 
 ## Autor
 
