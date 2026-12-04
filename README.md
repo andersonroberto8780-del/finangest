@@ -1,3 +1,4 @@
+
 # FinanGest
 
 ## Sobre o projeto
@@ -41,6 +42,34 @@ O FinanGest busca facilitar esse processo, oferecendo uma ferramenta para regist
 - [x] Classificação da situação financeira
 - [x] Validação do tipo de movimentação
 
+## Estrutura do motor financeiro
+
+O motor financeiro foi refatorado utilizando funções com responsabilidades específicas, melhorando a organização, a legibilidade, a reutilização e a manutenção do código.
+
+| Função | Responsabilidade |
+| --- | --- |
+| `calcularReceitas()` | Calcular o total de receitas |
+| `calcularDespesas()` | Calcular o total de despesas |
+| `calcularSaldo()` | Calcular a diferença entre receitas e despesas |
+| `listarMovimentacoes()` | Exibir as movimentações financeiras |
+| `exibirResumoFinanceiro()` | Exibir o resumo financeiro |
+
+### Conceitos aplicados
+
+- Funções reutilizáveis;
+- Parâmetros e argumentos;
+- Retorno de valores;
+- Escopo de variáveis;
+- Arrays de objetos;
+- Estruturas de repetição;
+- Estruturas condicionais;
+- Separação de responsabilidades;
+- Refatoração de código;
+- Code Review;
+- Testes de regressão.
+
+A refatoração preservou o comportamento do sistema nos sete cenários testados.
+
 ## Tecnologias
 
 ### Tecnologias iniciais
@@ -78,9 +107,21 @@ As movimentações financeiras podem ser alteradas diretamente no array `transac
 
 Cada movimentação possui uma descrição, um tipo e um valor.
 
+### Exemplo de resultado
+
+```text
+===== RESUMO FINANCEIRO =====
+Total de receitas: R$ 1000
+Total de despesas: R$ 300
+Saldo final: R$ 700
+Situação financeira: Saldo positivo
+```
+
 ## Objetivo de aprendizado
 
 Desenvolver uma aplicação Full Stack, aplicando conhecimentos de Engenharia de Software, lógica de programação, desenvolvimento front-end, back-end, banco de dados e controle de versões.
+
+O projeto também busca aplicar boas práticas de desenvolvimento, documentação técnica, organização de código e testes de software.
 
 ## Testes realizados
 
@@ -98,6 +139,17 @@ Os testes foram realizados manualmente pelo terminal, utilizando o Node.js, com 
 
 **Resultado geral:** 7 de 7 testes manuais aprovados.
 
+### Testes de regressão — 04/12/2026
+
+Após a refatoração do motor financeiro, os sete casos de teste foram executados novamente para verificar se as alterações preservaram o comportamento do sistema.
+
+- Total de testes executados: 7
+- Testes aprovados: 7
+- Testes reprovados: 0
+- Taxa de aprovação: 100%
+
+Nenhuma regressão foi identificada nos cenários testados.
+
 ## Limitações atuais
 
 Nesta versão, o FinanGest funciona exclusivamente pelo terminal e utiliza dados definidos manualmente no código.
@@ -106,11 +158,17 @@ O sistema ainda não possui interface gráfica, armazenamento permanente de dado
 
 Suas funcionalidades estão limitadas à listagem e classificação de movimentações, ao cálculo de receitas, despesas e saldo financeiro e à validação do tipo de movimentação.
 
+A validação completa dos valores financeiros e os testes automatizados ainda não foram implementados.
+
 O saldo financeiro calculado representa a diferença entre as receitas e despesas registradas, não necessariamente o lucro contábil do negócio.
 
 ## Status do projeto
 
-Em desenvolvimento — Motor financeiro inicial implementado e validado por meio de sete testes manuais.
+Em desenvolvimento — Motor financeiro implementado, refatorado em cinco funções reutilizáveis e validado por meio de sete testes manuais de regressão.
+
+### Próxima etapa prevista
+
+Implementação do cadastro de movimentações financeiras.
 
 ## Autor
 
